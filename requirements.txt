@@ -1,0 +1,7 @@
+pandas
+matplotlib
+jupyter
+
+# Only needed for the optional MySQL part of the notebook
+sqlalchemy
+pymysql
