@@ -102,7 +102,7 @@ The numbers are the same in Python, SQL and Power BI.
 
 1. Download this repository (green **Code** button → **Download ZIP**), or clone it:
    ```
-   git clone <this repository link>
+   git clone https://github.com/MarwanH93/olist-late-delivery-analysis.git
    ```
 2. Install the Python libraries:
    ```
